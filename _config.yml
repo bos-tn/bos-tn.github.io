@@ -5,12 +5,13 @@ since: 2023               # first year in the copyright line
 description: Engineering projects, analysis, and writing by Boston Blake.
 author: Boston Blake
 email: bablake@widener.edu
+consulting_email: bostonajblake@gmail.com   # shown on /consulting/
 linkedin: https://www.linkedin.com/in/bostn
 github: bos-tn
 
 # For a user site (username.github.io) leave baseurl empty.
 # For a project site (username.github.io/portfolio) set baseurl: /portfolio
-url: https://bos-tn.github.io
+url: https://blake.boston
 baseurl: ""
 
 markdown: kramdown
