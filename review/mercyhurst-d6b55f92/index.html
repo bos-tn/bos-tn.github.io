@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mercyhurst Esports broadcast options</title>
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer">
+<link rel="stylesheet" href="options.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <filter id="ripple" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.004 0.09" numOctaves="2" seed="7">
+      <animate id="ripple-anim" attributeName="baseFrequency" dur="8s" values="0.004 0.09;0.004 0.11;0.004 0.09" repeatCount="indefinite"/>
+    </feTurbulence>
+    <feDisplacementMap id="ripple-map" in="SourceGraphic" scale="22" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+</svg>
+
+<div class="top">
+  <header class="head">
+    <img src="assets/leagueos-avatar-preview.png" alt="Mercyhurst Esports block M" class="head-mark">
+    <div>
+      <h1>Mercyhurst Esports broadcast options</h1>
+      <p>Shape the look of your stream graphics. Every control changes the live preview. When it looks right, copy your selections at the bottom and send them back to us.</p>
+    </div>
+  </header>
+
+  <div class="work">
+    <section class="view" aria-label="Live preview">
+      <div class="tabs" role="tablist" aria-label="Scene" id="tabs"></div>
+      <div class="stage-wrap" id="stage-wrap">
+        <div class="stage" id="stage">
+          <canvas id="plate" width="1920" height="1080"></canvas>
+          <div class="gamefeed" id="gamefeed" hidden><span>Your game appears here</span></div>
+
+          <div class="scene" data-scene="starting">
+            <div class="mast"><img class="logo" alt=""><div><b>Mercyhurst Esports</b><span data-detail="0.3">Lakers of the NECC</span></div></div>
+            <div class="coord" data-detail="0.45"><b>42.1035&deg; N&ensp;80.0532&deg; W</b><span>Erie, Pennsylvania</span></div>
+            <div class="above" style="left:120px;width:1100px">
+              <div class="kicker" data-detail="0.2">Valorant, NECC regular season</div>
+              <div class="title">Starting soon</div>
+            </div>
+            <div class="card">
+              <span class="card-label" data-detail="0.35">First map</span>
+              <b class="card-teams">Mercyhurst <i>vs</i> Opponent</b>
+              <span class="clock" data-countdown>4:59</span>
+            </div>
+          </div>
+
+          <div class="scene" data-scene="matchup">
+            <div class="mast"><img class="logo" alt=""><div><b>Mercyhurst Esports</b><span data-detail="0.3">Lakers of the NECC</span></div></div>
+            <div class="coord" data-detail="0.45"><b>Week 7</b><span>Best of 3</span></div>
+            <div class="above" style="left:120px;width:1680px">
+              <div class="plates">
+                <div class="team home"><img class="logo" alt=""><div><b>Mercyhurst</b><span data-detail="0.3">Lakers, 6&ndash;1</span></div></div>
+                <div class="versus">vs</div>
+                <div class="team away"><div class="crest">OPP</div><div><b>Opponent</b><span data-detail="0.3">Visitors, 4&ndash;3</span></div></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="scene" data-scene="rosters">
+            <div class="mast"><img class="logo" alt=""><div><b>Mercyhurst Esports</b><span data-detail="0.3">Lakers of the NECC</span></div></div>
+            <div class="coord" data-detail="0.45"><b>Rosters</b><span>Valorant</span></div>
+            <div class="above" style="left:120px;width:1680px">
+              <div class="rosters">
+                <div class="roster home"><h3>Mercyhurst</h3><ol><li>Tidewater</li><li>Squall</li><li>Breakwall</li><li>Driftline</li><li>Northeaster</li></ol></div>
+                <div class="roster away"><h3>Opponent</h3><ol><li>Visitor One</li><li>Visitor Two</li><li>Visitor Three</li><li>Visitor Four</li><li>Visitor Five</li></ol></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="scene" data-scene="gameplay">
+            <div class="bug">
+              <div class="marker can"><span class="tag">MERCY</span><b>1</b></div>
+              <div class="bug-mid"><span>Map 2 of 3</span><span class="soundings" data-detail="0.25"><i class="on"></i><i class="on"></i><i></i></span></div>
+              <div class="marker nun"><b>1</b><span class="tag">OPP</span></div>
+            </div>
+          </div>
+
+          <div class="scene" data-scene="brb">
+            <div class="mast"><img class="logo" alt=""><div><b>Mercyhurst Esports</b><span data-detail="0.3">Lakers of the NECC</span></div></div>
+            <div class="coord" data-detail="0.45"><b>Intermission</b><span>Map 2 of 3</span></div>
+            <div class="above" style="left:120px;width:1100px">
+              <div class="kicker" data-detail="0.2">Between maps</div>
+              <div class="title">Be right back</div>
+            </div>
+            <div class="card">
+              <span class="card-label" data-detail="0.35">Series</span>
+              <b class="card-teams">Mercyhurst 1 <i>vs</i> 1 Opponent</b>
+            </div>
+          </div>
+
+          <div class="scene" data-scene="post">
+            <div class="mast"><img class="logo" alt=""><div><b>Mercyhurst Esports</b><span data-detail="0.3">Lakers of the NECC</span></div></div>
+            <div class="coord" data-detail="0.45"><b>Final</b><span>Valorant, best of 3</span></div>
+            <div class="above" style="left:120px;width:1100px">
+              <div class="kicker" data-detail="0.2">Ring the bell</div>
+              <div class="title win">Lakers win</div>
+            </div>
+            <div class="final"><b>2</b><i>&ndash;</i><b>1</b><span data-detail="0.3">Mercyhurst over Opponent</span></div>
+          </div>
+
+          <div class="marquee" id="marquee">
+            <span class="mq-tag">NECC</span>
+            <div class="mq-crawl"><div class="mq-track" id="mq-track"></div></div>
+            <span class="mq-social" data-detail="0.4">@hurstesports</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="bgpick">
+        <div class="bgpick-head">
+          <h2 id="bg-title">Background for Starting Soon</h2>
+          <p id="bg-note"></p>
+        </div>
+        <div class="strip" id="strip" role="radiogroup" aria-labelledby="bg-title"></div>
+      </div>
+    </section>
+
+    <aside class="panel" aria-label="Design controls">
+      <div class="group">
+        <h2>Starting point</h2>
+        <div class="presets" id="presets"></div>
+      </div>
+      <div class="group">
+        <h2>Feel</h2>
+        <div id="sliders"></div>
+      </div>
+      <div class="group">
+        <h2>Identity</h2>
+        <div id="choices"></div>
+      </div>
+    </aside>
+  </div>
+</div>
+
+<section class="sum" aria-labelledby="sum-h">
+  <div class="sum-inner">
+    <div class="sum-text">
+      <h2 id="sum-h">Your selections</h2>
+      <p>Add your name and any notes, then copy the summary into an email or message to us. Your choices stay in this browser if you come back later.</p>
+      <label for="who">Your name</label>
+      <input id="who" type="text" autocomplete="name">
+      <label for="notes">Notes</label>
+      <textarea id="notes" rows="4" placeholder="Anything you liked, disliked or want to see changed"></textarea>
+      <div class="sum-actions">
+        <button type="button" id="copy" class="primary">Copy selections</button>
+        <button type="button" id="reset">Back to the proposed design</button>
+        <span id="copied" role="status"></span>
+      </div>
+    </div>
+    <div class="sum-list">
+      <dl id="sum-list"></dl>
+      <textarea id="sum-raw" class="sum-raw" readonly aria-label="Selections as text" rows="6"></textarea>
+    </div>
+  </div>
+  <p class="fine">Team names, scores and player names in the preview are samples. Mercyhurst logos are shown for review only. This is a design proposal; it is not produced or endorsed by Mercyhurst University. The final graphics run inside the stream control app and OBS at 1920&times;1080.</p>
+</section>
+
+<script src="plate-engine.js"></script>
+<script src="options.js"></script>
+</body>
+</html>
