@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mercyhurst Esports broadcast options</title>
+<title>Mercyhurst Esports stream look</title>
 <meta name="robots" content="noindex, nofollow, noarchive">
 <meta name="referrer" content="no-referrer">
 <link rel="stylesheet" href="options.css">
@@ -22,8 +22,8 @@
   <header class="head">
     <img src="assets/leagueos-avatar-preview.png" alt="Mercyhurst Esports block M" class="head-mark">
     <div>
-      <h1>Mercyhurst Esports broadcast options</h1>
-      <p>Shape the look of your stream graphics. Every control changes the live preview. When it looks right, copy your selections at the bottom and send them back to us.</p>
+      <h1>Mercyhurst Esports stream look</h1>
+      <p>Play with the settings until it looks right, then send me your picks from the bottom of the page.</p>
     </div>
   </header>
 
@@ -122,7 +122,7 @@
 
     <aside class="panel" aria-label="Design controls">
       <div class="group">
-        <h2>Starting point</h2>
+        <h2>Start from</h2>
         <div class="presets" id="presets"></div>
       </div>
       <div class="group">
@@ -130,7 +130,7 @@
         <div id="sliders"></div>
       </div>
       <div class="group">
-        <h2>Identity</h2>
+        <h2>Look</h2>
         <div id="choices"></div>
       </div>
     </aside>
@@ -140,15 +140,15 @@
 <section class="sum" aria-labelledby="sum-h">
   <div class="sum-inner">
     <div class="sum-text">
-      <h2 id="sum-h">Your selections</h2>
-      <p>Add your name and any notes, then copy the summary into an email or message to us. Your choices stay in this browser if you come back later.</p>
+      <h2 id="sum-h">Your picks</h2>
+      <p>Add your name, copy, and send it to me.</p>
       <label for="who">Your name</label>
       <input id="who" type="text" autocomplete="name">
       <label for="notes">Notes</label>
-      <textarea id="notes" rows="4" placeholder="Anything you liked, disliked or want to see changed"></textarea>
+      <textarea id="notes" rows="4" placeholder="Anything you want changed"></textarea>
       <div class="sum-actions">
-        <button type="button" id="copy" class="primary">Copy selections</button>
-        <button type="button" id="reset">Back to the proposed design</button>
+        <button type="button" id="copy" class="primary">Copy my picks</button>
+        <button type="button" id="reset">Start over</button>
         <span id="copied" role="status"></span>
       </div>
     </div>
@@ -157,7 +157,7 @@
       <textarea id="sum-raw" class="sum-raw" readonly aria-label="Selections as text" rows="6"></textarea>
     </div>
   </div>
-  <p class="fine">Team names, scores and player names in the preview are samples. Mercyhurst logos are shown for review only. This is a design proposal; it is not produced or endorsed by Mercyhurst University. The final graphics run inside the stream control app and OBS at 1920&times;1080.</p>
+  <p class="fine">Names and scores are placeholders. Logos are shown for review only. This is a design proposal, not produced or endorsed by Mercyhurst University.</p>
 </section>
 
 <script src="plate-engine.js"></script>

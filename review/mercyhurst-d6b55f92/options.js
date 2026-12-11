@@ -53,16 +53,16 @@
   };
 
   const PRESETS = [
-    { id: 'proposed', name: 'Proposed', sub: 'Our recommendation',
+    { id: 'proposed', name: 'Recommended', sub: '',
       v: { detail: 60, smooth: 65, energy: 50, mood: 50, reflect: 55, lead: 'navy', accent: 'amber', type: 'condensed', logo: 'esports',
         bg: { starting: 'plate-04', matchup: 'plate-03', rosters: 'plate-01', brb: 'plate-02', post: 'plate-06' } } },
-    { id: 'clean', name: 'Clean and modern', sub: 'Quiet, sharp, flat',
+    { id: 'clean', name: 'Clean and modern', sub: '',
       v: { detail: 15, smooth: 25, energy: 25, mood: 45, reflect: 30, lead: 'navy', accent: 'shoal', type: 'condensed', logo: 'esports',
         bg: { starting: 'plate-04', matchup: 'plate-01', rosters: 'plate-01', brb: 'plate-07', post: 'plate-05' } } },
-    { id: 'gamenight', name: 'Big game night', sub: 'Busy, bright, loud',
+    { id: 'gamenight', name: 'Big game night', sub: '',
       v: { detail: 92, smooth: 20, energy: 92, mood: 42, reflect: 80, lead: 'even', accent: 'amber', type: 'condensed', logo: 'esports',
         bg: { starting: 'plate-08', matchup: 'plate-03', rosters: 'plate-02', brb: 'plate-02', post: 'plate-06' } } },
-    { id: 'heritage', name: 'Heritage', sub: 'Shield, serif, calm',
+    { id: 'heritage', name: 'Heritage', sub: '',
       v: { detail: 45, smooth: 90, energy: 22, mood: 56, reflect: 50, lead: 'navy', accent: 'white', type: 'heritage', logo: 'shield',
         bg: { starting: 'plate-05', matchup: 'plate-01', rosters: 'plate-07', brb: 'plate-05', post: 'plate-06' } } }
   ];
@@ -83,7 +83,7 @@
 
   // ---------- Build controls ----------
   $('#presets').innerHTML = PRESETS.map((p) =>
-    `<button type="button" data-preset="${p.id}" aria-pressed="false"><b>${esc(p.name)}</b><small>${esc(p.sub)}</small></button>`).join('');
+    `<button type="button" data-preset="${p.id}" aria-pressed="false"><b>${esc(p.name)}</b>${p.sub ? `<small>${esc(p.sub)}</small>` : ''}</button>`).join('');
 
   $('#sliders').innerHTML = SLIDERS.map((s) => `
     <div class="sl">
@@ -185,13 +185,13 @@
     $$('.scene', stage).forEach((s) => s.classList.toggle('on', s.dataset.scene === scene));
     $('#gamefeed').hidden = !sc.noBg;
     $('#marquee').classList.toggle('hide', !!sc.noBg);
-    $('#bg-title').textContent = sc.noBg ? 'Gameplay background' : 'Background for ' + sc.name;
+    $('#bg-title').textContent = sc.noBg ? 'Gameplay' : sc.name + ' background';
     strip.classList.toggle('none', !!sc.noBg);
     strip.hidden = !!sc.noBg;
     const cur = state.bg[scene];
     $('#bg-note').textContent = sc.noBg
-      ? 'Gameplay has no background: the scoreboard sits over the game itself.'
-      : (P.list.find((p) => p.id === cur) || {}).note || '';
+      ? 'No background here. The scoreboard sits on top of the game.'
+      : '';
     $$('button', strip).forEach((b) => b.setAttribute('aria-checked', String(b.dataset.plate === cur)));
     const pl = P.list.find((p) => p.id === cur);
     stage.classList.toggle('on-light', !sc.noBg && !!pl && pl.tone === 'light');
@@ -265,11 +265,11 @@
   });
   $('#copy').addEventListener('click', async () => {
     const text = summaryText();
-    try { await navigator.clipboard.writeText(text); $('#copied').textContent = 'Copied. Paste it into your reply.'; }
+    try { await navigator.clipboard.writeText(text); $('#copied').textContent = 'Copied. Send it to me.'; }
     catch (e) {
       const r = $('#sum-raw'); r.focus(); r.select();
       let ok = false; try { ok = document.execCommand('copy'); } catch (x) { /* unsupported */ }
-      $('#copied').textContent = ok ? 'Copied. Paste it into your reply.' : 'Press Ctrl+C (or Cmd+C) to copy the selected text.';
+      $('#copied').textContent = ok ? 'Copied. Send it to me.' : 'Press Ctrl+C (or Cmd+C) to copy the selected text.';
     }
   });
   setInterval(() => {
@@ -282,8 +282,8 @@
   // ---------- Summary ----------
   function rows() {
     const presetName = (id) => (PRESETS.find((p) => p.id === id) || {}).name || id;
-    const out = [['Starting point', state.preset === 'custom' ? 'Custom, adjusted from ' + presetName(state.base) : presetName(state.preset)]];
-    SLIDERS.forEach((s) => out.push([s.label, `${state[s.key]} of 100 (${word(state[s.key], s.lo, s.hi)}; ${s.lo} to ${s.hi})`]));
+    const out = [['Started from', state.preset === 'custom' ? presetName(state.base) + ', adjusted' : presetName(state.preset)]];
+    SLIDERS.forEach((s) => out.push([s.label, `${state[s.key]}/100, ${word(state[s.key], s.lo, s.hi)}`]));
     CHOICES.forEach((c) => out.push([c.label, opt(c.key, state[c.key]).t]));
     SCENES.filter((s) => !s.noBg).forEach((s) => out.push([s.name + ' background', plateName(state.bg[s.id])]));
     if (state.who) out.push(['Name', state.who]);
@@ -291,7 +291,7 @@
     return out;
   }
   function summaryText() {
-    return 'Mercyhurst Esports broadcast design selections\n' + rows().map(([k, v]) => k + ': ' + v).join('\n');
+    return 'Mercyhurst Esports stream look picks\n' + rows().map(([k, v]) => k + ': ' + v).join('\n');
   }
   function renderSummary() {
     $('#sum-list').innerHTML = rows().map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('');
