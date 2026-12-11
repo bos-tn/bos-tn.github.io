@@ -27,7 +27,7 @@ title: Home
 </tr>
 <tr>
 <td><ul><li><a href="https://doi.org/10.1115/IMECE2025-165930">Conference Paper: Tribology of 3D-Printed PETG/PTFE Composites, ASME IMECE 2025</a><br><small>(external doi.org)</small></li></ul></td>
-<td><ul><li><a href="{{ '/consulting/' | relative_url }}">Consulting</a><br><small>(esports apps, 3D printing)</small></li></ul></td>
+<td><ul><li><a href="{{ '/consulting/' | relative_url }}">Consulting</a><br><small>(esports stream apps, CAD and prototyping)</small></li></ul></td>
 </tr>
 {% if site.email != "" or site.linkedin != "" or site.github != "" %}
 <tr>
