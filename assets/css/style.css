@@ -108,3 +108,6 @@ table.skills td { vertical-align: top; }
   table.entry td { display: block; text-align: left !important; padding-left: 0 !important; }
   table.skills th, table.skills td { display: block; width: auto; }
 }
+
+/* About page portrait */
+img.portrait { width: 300px; max-width: 70%; height: auto; border: 1px solid #808080; }

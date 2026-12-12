@@ -1,32 +1,31 @@
 # Portfolio site
 
-Jekyll site for GitHub Pages. GitHub builds it on every push.
+Jekyll site for GitHub Pages, live at https://blake.boston. The repo is `bos-tn/bos-tn.github.io`, and GitHub builds the site on every push to `main`. The custom domain is set in `CNAME` and registered through Namecheap.
 
-## First-time setup
+## Layout
 
-1. On GitHub, create a public repo named `<your-username>.github.io`.
-2. In this `site` folder:
-   ```
-   git init
-   git add .
-   git commit -m "Initial portfolio scaffold"
-   git branch -M main
-   git remote add origin https://github.com/<your-username>/<your-username>.github.io.git
-   git push -u origin main
-   ```
-3. On GitHub, open Settings > Pages and set the source to "Deploy from a branch", branch `main`, folder `/ (root)`.
-4. Fill in `email`, `linkedin`, and `github` in `_config.yml`.
+| Path | Contents |
+|---|---|
+| `index.md` | Home page |
+| `projects.md`, `systems.md` | Project tables for the two sections |
+| `consulting.md`, `resume.md`, `about.md` | Other top-level pages |
+| `_projects/<slug>.md` | One case study per entry |
+| `assets/projects/<slug>/` | Hero and figures for each entry |
+| `assets/consulting/`, `assets/images/` | Images for the consulting and about pages |
+| `assets/docs/resume.pdf` | One-page resume, the only download on the site |
+| `review/` | Unlisted client review pages |
 
-The site appears at `https://<your-username>.github.io/` a minute or two after each push.
+Raw project files and working notes live in `OneDrive\Documents\Claude\Projects\Portfolio`, never here. Only cleaned, selected assets go in this repo.
 
 ## Adding an entry
 
-Entries live in `_projects/<slug>.md`. Images and PDFs go in `assets/projects/<slug>/`. Keep `published: false` until the entry passes review, then set it to `true` and push.
+Run `python tools/new_entry.py <slug> "<Entry title>"` from the Portfolio folder. It creates `_projects/<slug>.md` and `assets/projects/<slug>/` here. Keep `published: false` until the entry is reviewed, then set it to `true`, commit, and push. The repo is public, so a draft can still be read on GitHub.
 
-## Preview locally (optional)
+## Preview locally
 
 ```
 gem install jekyll kramdown-parser-gfm
-jekyll serve
+jekyll serve --unpublished
 ```
-Then open http://localhost:4000. Unpublished entries can be previewed with `jekyll serve --unpublished`.
+
+Then open http://localhost:4000.
