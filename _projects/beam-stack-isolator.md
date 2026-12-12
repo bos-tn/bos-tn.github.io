@@ -3,7 +3,7 @@ title: Beam-Stack Vibration Isolator Model
 slug: beam-stack-isolator
 section: engineering
 hook: Python model of nodal beam-stack vibration isolators, built with Claude Fable. It reproduces the band gaps of the Section 5 designs in Rai et al. (2022) and agrees with an independent finite element solver to about 10⁻⁴ dB.
-role: Solo, with Claude Fable as a coding agent
+role: Worked with Dr. Conor Marr; Claude Fable as a coding agent
 timeframe: Sep 2026 to present
 skills: [Modeling and programming, Analysis and simulation]
 tools: [Python, NumPy, SciPy, Matplotlib, Claude Fable]
@@ -23,7 +23,7 @@ published: true
 
 A nodal beam-stack isolator is a stack of thin beams with masses on their tips. Each beam is held at its nodal points, the two points that stay still in its first bending mode. At that beam's natural frequency the tip masses take the load, and almost no force passes down the stack. Tuning several beams to nearby frequencies makes a band gap: a range of frequencies the stack blocks. Rai, Rahn, Smith, and Marr showed this with a 3D-printed PLA prototype in 2022 [1].
 
-I built a Python model of these isolators to reproduce that paper and to design new stacks. You give it the beam geometry, tip masses, hinge stiffness, and material. It returns the force transmissibility curve, the band gaps, and which beam causes each notch. It reproduces the paper's Section 5 results. It does not reproduce the paper's four-beam prototype from the parameters as printed, and the reasons are below. I wrote the model with Claude Fable as a coding agent, and the last section covers how that went.
+I built a Python model of these isolators to reproduce that paper and to design new stacks. You give it the beam geometry, tip masses, hinge stiffness, and material. It returns the force transmissibility curve, the band gaps, and which beam causes each notch. It reproduces the paper's Section 5 results. It does not reproduce the paper's four-beam prototype from the parameters as printed, and the reasons are below. I worked on this with Dr. Conor Marr, one of the paper's authors. I wrote the model with Claude Fable as a coding agent, and the last section covers how that went.
 
 The model is the starting point for my M.S. thesis on 3D-printed versions of these isolators. The thesis designs and test plan are not on this page.
 
@@ -122,7 +122,7 @@ The model assumes linear, slender beams at small amplitude, rigid links, flexure
 
 ## My role
 
-I worked alone, with Claude Fable as a coding agent. I chose the paper and the scope, set the requirements for the model, had the code independently audited, and made the decisions on what to adopt. Fable wrote the solvers, tests, geometry code, and documentation.
+I worked with Dr. Conor Marr, one of the authors of [1], and used Claude Fable as a coding agent. I chose the paper and the scope, set the requirements for the model, had the code independently audited, and made the decisions on what to adopt. Fable wrote the solvers, tests, geometry code, and documentation.
 
 ## References
 
