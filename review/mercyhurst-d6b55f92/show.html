@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mercyhurst Esports show and transitions</title>
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer">
+<link rel="stylesheet" href="options.css">
+<link rel="stylesheet" href="show.css">
+</head>
+<body>
+<div class="top">
+  <header class="head">
+    <img src="assets/leagueos-avatar-preview.png" alt="Mercyhurst Esports block M" class="head-mark">
+    <div>
+      <h1>Mercyhurst Esports show and transitions</h1>
+      <p>Plan what goes on air, then rate the transition ideas. Send me your picks from the bottom of the page.</p>
+    </div>
+    <nav class="pages" aria-label="Review pages">
+      <a href="index.html">Stream look</a>
+      <a href="show.html" aria-current="page">Show and transitions</a>
+    </nav>
+  </header>
+
+  <!-- ===== Part 1: the show ===== -->
+  <section class="part" aria-labelledby="show-h">
+    <div class="part-head">
+      <h2 id="show-h"><span class="num">1</span> The show</h2>
+      <p>Which scenes go on air, in what order, and what runs on top of the game.</p>
+    </div>
+    <div class="work">
+      <div class="show-main">
+        <div class="run">
+          <div class="run-head">
+            <h3>Run of show</h3>
+            <p id="run-est" class="run-est"></p>
+          </div>
+          <ol class="runbar" id="runbar" aria-hidden="true"></ol>
+          <ul class="legend" aria-hidden="true">
+            <li><i class="k-pre"></i>Before the match</li>
+            <li><i class="k-game"></i>Games</li>
+            <li><i class="k-break"></i>Between games</li>
+            <li><i class="k-post"></i>After</li>
+            <li><i class="k-maybe"></i>Only if the series goes that far</li>
+          </ul>
+          <table class="runlist">
+            <caption class="sr">Run of show, with start times from the moment the stream goes live</caption>
+            <thead><tr><th scope="col">Starts</th><th scope="col">On screen</th><th scope="col">Length</th></tr></thead>
+            <tbody id="runlist"></tbody>
+          </table>
+          <p class="run-note">Game and break lengths are rough averages for planning.</p>
+        </div>
+
+        <div class="scenes-head">
+          <h3>Scenes</h3>
+          <p id="look-note"></p>
+        </div>
+        <div class="scenes" id="scenes"></div>
+      </div>
+
+      <aside class="panel" aria-label="Show settings">
+        <div class="group">
+          <h2>Start from</h2>
+          <div class="presets" id="show-presets"></div>
+        </div>
+        <div class="group">
+          <h2>Match</h2>
+          <div id="match-choices"></div>
+        </div>
+        <div class="group">
+          <h2>On screen</h2>
+          <div id="extra-choices"></div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ===== Part 2: stingers ===== -->
+  <section class="part" aria-labelledby="st-h">
+    <div class="part-head">
+      <h2 id="st-h"><span class="num">2</span> Transition stingers</h2>
+      <p>A stinger is the short animation that covers the screen while the stream switches scenes. These are rough ideas, not finished videos. Watch each one, rate it, and pick where it plays.</p>
+    </div>
+    <div class="work">
+      <div class="st-main">
+        <div class="transport">
+          <label class="pair"><span>Show it between</span>
+            <select id="pair"></select>
+          </label>
+          <div class="tabs transport-btns">
+            <button type="button" id="st-play">Play</button>
+            <button type="button" id="st-loop" aria-pressed="true">Loop</button>
+            <button type="button" id="st-slow" aria-pressed="false">Slow motion</button>
+            <button type="button" id="st-sound" aria-pressed="false">Sound sketch</button>
+          </div>
+        </div>
+        <div class="st-stage">
+          <canvas id="st" width="1920" height="1080" role="img" aria-label="Stinger preview"></canvas>
+        </div>
+        <div class="scrub">
+          <input type="range" id="scrub" min="0" max="1000" step="1" value="0" aria-label="Stinger position">
+          <div class="scrub-marks" aria-hidden="true">
+            <span class="cutmark" id="cutmark"><b>Scene switches here</b></span>
+          </div>
+          <div class="scrub-ends"><span>0 s</span><span id="st-len"></span></div>
+        </div>
+
+        <div class="st-info" id="st-info" aria-live="polite"></div>
+
+        <div class="concepts" id="concepts"></div>
+      </div>
+
+      <aside class="panel" aria-label="Stinger settings">
+        <div class="group">
+          <h2>Where they play</h2>
+          <div id="assign"></div>
+        </div>
+        <div class="group">
+          <h2>Style</h2>
+          <div id="st-choices"></div>
+        </div>
+        <div class="group">
+          <h2>Your idea</h2>
+          <label class="sr" for="st-idea">Your own stinger idea</label>
+          <textarea id="st-idea" class="panel-text" rows="4" placeholder="A stinger you have seen and liked, or your own idea"></textarea>
+        </div>
+      </aside>
+    </div>
+  </section>
+</div>
+
+<section class="sum" aria-labelledby="sum-h">
+  <div class="sum-inner">
+    <div class="sum-text">
+      <h2 id="sum-h">Your picks</h2>
+      <p>Add your name, copy, and send it to me.</p>
+      <label for="who">Your name</label>
+      <input id="who" type="text" autocomplete="name">
+      <label for="notes">Notes</label>
+      <textarea id="notes" rows="4" placeholder="Anything you want changed"></textarea>
+      <div class="sum-actions">
+        <button type="button" id="copy" class="primary">Copy my picks</button>
+        <button type="button" id="reset">Start over</button>
+        <span id="copied" role="status"></span>
+      </div>
+    </div>
+    <div class="sum-list">
+      <dl id="sum-list"></dl>
+      <textarea id="sum-raw" class="sum-raw" readonly aria-label="Selections as text" rows="6"></textarea>
+    </div>
+  </div>
+  <p class="fine">Names, scores and lengths are placeholders. Logos are shown for review only. Stingers are sketches drawn in the browser; the final ones are rendered as video. This is a design proposal, not produced or endorsed by Mercyhurst University.</p>
+</section>
+
+<script src="plate-engine.js"></script>
+<script src="show.js"></script>
+</body>
+</html>

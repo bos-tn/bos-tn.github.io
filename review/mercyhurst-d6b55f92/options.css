@@ -19,7 +19,13 @@ button,input,textarea{font:inherit;}
 
 /* ---------- Top band: preview and controls ---------- */
 .top{background:var(--deep);color:#E9F2EE;color-scheme:dark;padding:28px clamp(16px,3vw,40px) 40px;}
-.head{display:flex;align-items:center;gap:20px;max-width:1480px;margin:0 auto 22px;}
+.head{display:flex;flex-wrap:wrap;align-items:center;gap:16px 20px;max-width:1480px;margin:0 auto 22px;}
+.head > div{flex:1 1 420px;}
+.pages{display:flex;flex-wrap:wrap;gap:6px;}
+.pages a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid #24405A;border-radius:6px;background:#0D2236;color:#E9F2EE;font-weight:600;text-decoration:none;}
+.pages a:hover{border-color:var(--shoal);}
+.pages a[aria-current="page"]{background:var(--green);border-color:var(--shoal);}
+.pages a:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
 .head-mark{width:72px;height:72px;flex:none;}
 .head h1{font-family:'Big Shoulders',sans-serif;font-weight:900;font-size:clamp(32px,4.2vw,52px);line-height:1.05;}
 .head p{margin:6px 0 0;max-width:70ch;color:#C7DCD6;}
