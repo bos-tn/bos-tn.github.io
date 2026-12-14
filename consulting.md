@@ -18,6 +18,8 @@ permalink: /consulting/
 
 <p>I built the stream control app that runs the Widener Esports broadcasts. It is a Windows app that builds a full OBS scene collection and runs every scene from one control panel. Other universities have since hired me to build versions for their own esports programs.</p>
 
+<p>For a sample of my broadcast work, see Widener Esports on <a href="https://www.youtube.com/@wideneresports">YouTube</a> <small>(external youtube.com)</small> and <a href="https://www.twitch.tv/wideneresports">Twitch</a> <small>(external twitch.tv)</small>.</p>
+
 <ul>
 <li>Builds the OBS scenes for you: Starting Soon, Matchup, Rosters, Scoreboard, Be Right Back, and Post-Match.</li>
 <li>One control panel drives every scene. Score and team changes show on stream right away.</li>
