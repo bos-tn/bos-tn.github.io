@@ -8,6 +8,7 @@ email: bablake@widener.edu
 consulting_email: bostonajblake@gmail.com   # shown on /consulting/
 linkedin: https://www.linkedin.com/in/bostn
 github: bos-tn
+google_analytics: G-DR5SNE7D65   # GA4 measurement ID, loaded in _layouts/default.html
 
 # For a user site (username.github.io) leave baseurl empty.
 # For a project site (username.github.io/portfolio) set baseurl: /portfolio
