@@ -7,8 +7,8 @@ role: First author, with Ryan Mendenhall and Dr. Babak Eslami
 timeframe: Published August 2025   # TODO: add the months the work ran
 skills: [Testing and data]
 tools: [Bambu Lab X1C with AMS, Tinius Olsen 100 ST, ADMET eXpert 5600, Asylum Research MFP3D AFM, Python, MATLAB]
-hero: /assets/projects/pla-cf-composites/hero.png
-hero_alt: Line plot of flexural strength against the share of carbon fiber PLA layers for 0.4, 0.6, and 0.8 mm nozzles. Strength falls as the carbon fiber share rises, and the 0.8 mm nozzle is strongest at every ratio.
+hero: /assets/projects/pla-cf-composites/hero.jpg
+hero_alt: Macro photo of the fracture cross-section of a printed sandwich specimen, with black carbon fiber PLA layers on the top and bottom and a red PLA core.
 featured: false
 order: 20
 updated: 2026-12-14

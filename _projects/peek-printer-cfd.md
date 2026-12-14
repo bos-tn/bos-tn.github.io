@@ -4,7 +4,7 @@ slug: peek-printer-cfd
 section: engineering
 hook: Ansys CFX model of a Creatbot PEEK-300 heated chamber, checked against thermocouples within 5 °C, that found the bed zone where PEEK parts warp least. Part of a PEEK processing study with American Additive Manufacturing.
 role: Team of five Manufacturing Fellows; I made the IR camera mount and worked on project direction and results analysis
-timeframe: "2024 to 2025 [UNCONFIRMED: program dates]"
+timeframe: 2024 to 2025
 skills: [Analysis and simulation, Testing and data]
 tools: [Ansys CFX, Creatbot PEEK-300, Optris Xi 80, Thermocouples]
 hero: /assets/projects/peek-printer-cfd/hero.png
@@ -14,7 +14,7 @@ docs_on_request:
 featured: false
 order: 2
 updated: 2026-12-14
-published: false
+published: true
 ---
 
 {% assign img = '/assets/projects/peek-printer-cfd/' | relative_url %}

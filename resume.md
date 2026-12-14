@@ -82,7 +82,7 @@ Chester, PA &middot; <a href="mailto:{{ site.email }}">{{ site.email }}</a> &mid
 <li>Won a $500 ASTM Philadelphia chapter grant for the proposal, then $300 for best poster design at the chapter poster presentation.</li>
 </ul>
 
-<table class="entry"><tr><td><b>Characterization of CF-Reinforced PLA Composites in FDM 3D Printing</b></td><td class="date">2025</td></tr></table>
+<table class="entry"><tr><td><b><a href="{{ '/projects/pla-cf-composites/' | relative_url }}">Characterization of CF-Reinforced PLA Composites in FDM 3D Printing</a></b></td><td class="date">2025</td></tr></table>
 <p class="meta">First author. Journal of Manufacturing and Materials Processing. <a href="https://doi.org/10.3390/jmmp9090288">doi.org/10.3390/jmmp9090288</a></p>
 <ul>
 <li>Mapped the tensile-flexural trade-off across 0 to 100% PLA-CF layer ratios and multiple nozzle diameters. Produced a design chart balancing strength and flexibility for end-use parts.</li>
@@ -90,11 +90,12 @@ Chester, PA &middot; <a href="mailto:{{ site.email }}">{{ site.email }}</a> &mid
 <li>Connected AFM and print-path observations to macroscale results to recommend mid-range layer ratios.</li>
 </ul>
 
-<table class="entry"><tr><td><b>Optimization of 3D Printing Parameters for High-Performance PEEK Polymers: A Multiscale Analysis</b></td><td class="date">Aug 2024 to Feb 2025</td></tr></table>
-<p class="meta">Researcher.</p>
+<table class="entry"><tr><td><b><a href="{{ '/projects/peek-printer-cfd/' | relative_url }}">PEEK Printing Optimization</a>, American Additive Manufacturing</b></td><td class="date">2024 to 2025</td></tr></table>
+<p class="meta">Manufacturing Fellow, Manufacturing PA Innovation Program. Team of five. <a href="{{ '/projects/peek-printer-cfd/' | relative_url }}">Full case study</a>.</p>
 <ul>
-<li>Optimized FDM print parameters for high-performance PEEK.</li>
-<li>Characterized parts with AFM and mechanical testing to improve surface quality and mechanical properties for engineering and biomedical uses.</li>
+<li>The team's Ansys CFX models of the Widener and AAM printer chambers, checked against thermocouples within 5 °C, found a hot zone on the build plate. Parts outside it warped more, so parts moved into it.</li>
+<li>Made the IR camera mount used to validate the CFD model. Analyzed test results and set next steps for the project.</li>
+<li>The program also tested tensile and flexural strength across nozzle temperature, print speed, and annealing.</li>
 </ul>
 
 <table class="entry"><tr><td><b>Infill Percentage vs. Nozzle Diameter in FDM 3D Printing</b></td><td class="date">2024</td></tr></table>
@@ -114,13 +115,12 @@ Chester, PA &middot; <a href="mailto:{{ site.email }}">{{ site.email }}</a> &mid
 <li>The study found that wall count set a trade-off: one wall gave lower friction than four walls, and more walls gave higher tensile strength. Top surface line width had a negligible effect on friction.</li>
 </ul>
 
-<table class="entry"><tr><td><b>In-Situ Electroplating FDM Prototype</b></td><td class="date"></td></tr></table>
-<p class="meta">Automation project.</p>
+<table class="entry"><tr><td><b><a href="{{ '/projects/electroplating-printer/' | relative_url }}">In-Situ Electroplating 3D Printer</a></b></td><td class="date">Fall 2024 to Sep 2025</td></tr></table>
+<p class="meta">Research project, Dr. Babak Eslami's lab. Best Poster, Engineering A, Widener SURCA Symposium 2025. <a href="{{ '/projects/electroplating-printer/' | relative_url }}">Full case study</a>.</p>
 <ul>
-<li>Prototyped a bistable mechanism with a copper-sulfate liquid feed to electroplate parts mid-print. Documented custom G-code phases and feasibility on a Bambu A-series printer.</li>
-<li>Solved the "don't pause the print" constraint with a deploy/retract path and electrical routing.</li>
-<li>Used basic PLC-style control on ESP32 and Arduino boards for tool-change timing.</li>
-<li>Set up a repeatable adhesion and conductivity test plan. Wrote build and validation steps for future revisions.</li>
+<li>Conceived and led an in-situ electroplating 3D printer: a tool-head copper anode and servo-driven solution feed on a Bambu Lab A1 plate conductive PLA between layers in an autonomous print, plate, and dry cycle.</li>
+<li>Wrote a G-code viewer that steps through a sliced print and marks the paths to plate.</li>
+<li>Embedded plated traces powered an LED.</li>
 </ul>
 
 <table class="entry"><tr><td><b>Production-Line Automation Study, Onexia (Industry Collaboration)</b></td><td class="date">Fall 2024</td></tr></table>

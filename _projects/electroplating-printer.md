@@ -16,7 +16,7 @@ docs_on_request:
 featured: false
 order: 3
 updated: 2026-12-14
-published: false
+published: true
 ---
 
 {% assign img = '/assets/projects/electroplating-printer/' | relative_url %}
