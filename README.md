@@ -9,6 +9,7 @@ Jekyll site for GitHub Pages, live at https://blake.boston. The repo is `bos-tn/
 | `index.md` | Home page |
 | `projects.md`, `systems.md` | Project tables for the two sections |
 | `consulting.md`, `resume.md`, `about.md` | Other top-level pages |
+| `consulting-pay.html` | Unlisted invoice payment page at `/consulting/pay/` |
 | `_projects/<slug>.md` | One case study per entry |
 | `assets/projects/<slug>/` | Hero and figures for each entry |
 | `lab.html`, `_includes/lab-launcher.html` | Standalone 3D tour at `/lab/` and its homepage window |
@@ -31,6 +32,14 @@ jekyll serve --unpublished
 ```
 
 Then open http://localhost:4000.
+
+## Consulting payments
+
+1. [Activate the Stripe account](https://docs.stripe.com/get-started/account/set-up) and connect the bank account for payouts.
+2. In [Stripe Customer Portal settings](https://dashboard.stripe.com/settings/billing/portal), keep invoice history enabled and activate the shareable login link in live mode. Set `consulting_billing_url` in `_config.yml` to that link. Individual invoice links and account credentials belong in Stripe.
+3. [Create an invoice](https://docs.stripe.com/invoicing/dashboard) for the client's billing email and agreed amount. Choose the payment methods for the invoice and email it with the payment link. Clients can also open `/consulting/pay/` and sign in to Stripe with the same email address.
+
+To test end to end, use a Stripe sandbox with a test invoice and set the sandbox portal link in a local Jekyll config override. The deployed page is accessible to anyone with the URL. Stripe handles sign-in and access to each client's invoices.
 
 ## The lab
 

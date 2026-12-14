@@ -6,6 +6,7 @@ description: Engineering projects, analysis, and writing by Boston Blake.
 author: Boston Blake
 email: bablake@widener.edu
 consulting_email: bostonajblake@gmail.com   # shown on /consulting/
+consulting_billing_url: https://billing.stripe.com/p/login/bJe28r3iK0mMcAa9XZg7e00   # Stripe Customer Portal's shareable live login link
 linkedin: https://www.linkedin.com/in/bostn
 github: bos-tn
 google_analytics: G-DR5SNE7D65   # GA4 measurement ID, loaded in _layouts/default.html

@@ -1,0 +1,18 @@
+---
+title: Consulting Payments
+hook: View and pay an invoice from Boston Blake Design & Software.
+permalink: /consulting/pay/
+noindex: true
+sitemap: false
+---
+{% assign billing_url = site.consulting_billing_url | default: '' | strip %}
+<main class="center">
+  <h1>Consulting Payments</h1>
+  <p>Boston Blake Design &amp; Software</p>
+  {% if billing_url != '' %}
+  <p>Sign in to Stripe with the email address on your invoice to view and pay it.</p>
+  <p><strong><a href="{{ billing_url | escape }}" rel="noreferrer">Open Stripe billing portal</a></strong></p>
+  {% endif %}
+  <p>Have an invoice email? You can pay directly from the link in that email.</p>
+  <p>For invoice help, <a href="mailto:{{ site.consulting_email | escape }}?subject=Consulting%20invoice">email Boston Blake</a>.</p>
+</main>
