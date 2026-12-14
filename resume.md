@@ -14,7 +14,7 @@ Chester, PA &middot; <a href="mailto:{{ site.email }}">{{ site.email }}</a> &mid
 
 <h2>Summary</h2>
 
-<p>M.S. mechanical engineering student (GPA 3.58) seeking a full-time R&amp;D, test, or prototype engineering role from May 2027, and part-time work now. Hands-on experience taking mechatronic and thermal prototypes from concept through fabrication, testing, and validation. Cut high-temperature 3D printer failures 40% by tracing them to chamber temperature and applying CFD-informed changes. Led a 6-person team that built and tested a vibration test table for Boeing and Parker Lord. First author of a peer-reviewed paper cited 16 times.</p>
+<p>M.S. mechanical engineering student (GPA 3.58) seeking a full-time R&amp;D, test, or prototype engineering role from May 2027, and part-time work now. Hands-on experience taking mechatronic and thermal prototypes from concept through fabrication, testing, and validation. Used CFD, checked against thermocouples to within 5 °C, to find where PEEK parts warp least in a high-temperature 3D printer. Led a 6-person team that built and tested a vibration test table for Boeing and Parker Lord. First author of a peer-reviewed paper cited 16 times.</p>
 
 <h2>Education</h2>
 
@@ -37,7 +37,8 @@ Chester, PA &middot; <a href="mailto:{{ site.email }}">{{ site.email }}</a> &mid
 <p class="meta">Chester, PA. Advisor: Dr. Babak Eslami.</p>
 <ul>
 <li>Design, build, and test prototype systems and test fixtures from concept through fabrication and validation.</li>
-<li>Performed CFD analysis of the heated chamber of a Creatbot PEEK-300 high-temperature FDM printer. Traced print failures to the chamber's temperature distribution; the CFD-informed changes cut print failures 40%.</li>
+<li>Manufacturing Fellow on a PEEK printing study with American Additive Manufacturing (Manufacturing PA Innovation Program). The team's Ansys CFX model of a Creatbot PEEK-300 heated chamber, checked against thermocouples to within 5 °C, found a hot zone on the build plate. Parts outside it warped more, so the team moved parts into it.</li>
+<li>Designed the IR camera mount used to validate the CFD model. Analyzed test results and turned them into next steps for the project.</li>
 <li>Lead thermal characterization studies and implement CFD-informed modifications to high-temperature polymer printing systems.</li>
 <li>Ran part-orientation and bed-location trials to improve part strength, surface quality, and manufacturing reliability.</li>
 <li>Run the department additive manufacturing lab: 13 printers (10 FDM, 2 SLA, 1 SLS). Run the printers' local network and set up VPN access through custom Raspberry Pi builds for remote use. Provide technical support and process optimization for student and faculty research.</li>

@@ -17,7 +17,7 @@ permalink: /about/
 <h2>What I do now</h2>
 
 <ul>
-<li>Research assistant to Dr. Babak Eslami since December 2023. I run the department additive manufacturing lab, which has 13 printers across FDM, SLA, and SLS. I also build test fixtures and run materials tests. My CFD work on a PEEK printer's heated chamber cut its print failures by 40%.</li>
+<li>Research assistant to Dr. Babak Eslami since December 2023. I run the department additive manufacturing lab, which has 13 printers across FDM, SLA, and SLS. I also build test fixtures and run materials tests. On a PEEK printing study with American Additive Manufacturing, our CFD model of a high-temperature printer's heated chamber showed where on the bed parts warp least.</li>
 <li>Teaching assistant for Fluid Mechanics since June 2026. I work with about 20 students a term and tutor across the mechanical engineering courses.</li>
 <li>Technical manager for the Widener Esports arena since June 2026. I keep about 40 PCs, the servers, the network, and the streaming setup running.</li>
 </ul>
