@@ -8,6 +8,8 @@ permalink: /consulting/
 
 <p class="center">I take on side work in two areas. Email me with what you need and your timeline, and I will reply with what I can do and when.</p>
 
+{% include wip-notice.html %}
+
 <p class="center">[ <a href="#stream">Esports Stream Control Apps</a> | <a href="#cad">CAD and Prototyping</a> | <a href="#contact">Contact</a> ]</p>
 
 <hr>

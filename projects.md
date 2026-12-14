@@ -6,7 +6,7 @@ permalink: /projects/
 
 <p class="center">Mechanical design, analysis, fabrication, and test work. Select a title for the full write-up.</p>
 
-<p class="notice"><b>NOTE:</b> This site is new and does not include all of my projects yet. For projects not documented here, see my <a href="{{ '/resume/' | relative_url }}">resume</a> or <a href="mailto:{{ site.email }}">email me</a> for more information.</p>
+{% include wip-notice.html %}
 
 {% assign items = site.projects | where: "section", "engineering" | sort: "order" %}
 {% if items.size > 0 %}

@@ -4,6 +4,8 @@ permalink: /about/
 ---
 <p class="section-title"><b>ABOUT ME</b></p>
 
+{% include wip-notice.html %}
+
 <p class="center"><img class="portrait" src="{{ '/assets/images/boston-blake.jpg' | relative_url }}" alt="Portrait of Boston Blake in a gray blazer and black shirt." width="300" height="293"></p>
 
 <div class="case-body">

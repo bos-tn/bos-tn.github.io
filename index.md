@@ -10,6 +10,8 @@ title: Home
 <b>Official Portfolio Home Page</b></p>
 </div>
 
+{% include wip-notice.html %}
+
 <hr>
 
 <table class="links">
