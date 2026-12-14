@@ -1,0 +1,122 @@
+/* Only the two instruments use desktop controls. The article inherits the site theme. */
+.quad-note { border-left: 3px solid navy; padding: 3px 12px; font-size: .93em; }
+.quad-results { width: 100%; font-variant-numeric: tabular-nums; }
+.quad-results caption { text-align: left; font-size: .92em; margin-bottom: 5px; }
+.case-body .quad-results td { text-align: right; }
+.instrument, .instrument * { box-sizing: border-box; }
+.instrument [hidden], .instrument[hidden] { display: none !important; }
+.instrument {
+  --raised: inset 1px 1px #fff, inset -1px -1px #161616, inset 2px 2px #dedede, inset -2px -2px #808080;
+  --recessed: inset 1px 1px #808080, inset -1px -1px white, inset 2px 2px #181818, inset -2px -2px #dedede;
+  padding: 4px;
+  background: #c9c9c9;
+  box-shadow: var(--raised);
+  font: 13px/1.35 Tahoma, Arial, sans-serif;
+  text-align: left;
+  color: #000;
+}
+.instrument .inset { box-shadow: var(--recessed); padding: 2px; }
+.instrument .win-title {
+  display: flex;
+  align-items: center;
+  min-height: 26px;
+  gap: 7px;
+  padding: 3px 5px;
+  background: linear-gradient(90deg, #000080, #1558a3 70%, #6c9eca);
+  font-weight: bold;
+  color: white;
+}
+.pixel-wave, .pixel-film { width: 17px; height: 15px; background: #021a29; border: 1px solid #fff; }
+.pixel-wave::after {
+  content: "";
+  display: block;
+  width: 2px;
+  height: 2px;
+  background: #55ff94;
+  transform: translate(1px,6px);
+  box-shadow: 2px 0 #55ff94, 3px -2px #55ff94, 4px -4px #55ff94, 5px -2px #55ff94, 6px 0 #55ff94, 7px 2px #55ff94, 8px 4px #55ff94, 9px 2px #55ff94, 10px 0 #55ff94, 12px 0 #55ff94;
+}
+.pixel-film { background: repeating-linear-gradient(90deg,white 0 2px,#111 2px 4px); padding: 3px 0; }
+.pixel-film::before { content: ""; display: block; height: 100%; background: #176698; }
+.instrument button, .instrument select {
+  font: inherit;
+  color: black;
+  background: #c9c9c9;
+  border: 0;
+  border-radius: 0;
+  min-height: 29px;
+  padding: 5px 11px;
+  box-shadow: var(--raised);
+  cursor: pointer;
+}
+.instrument button:hover { background: #d7d7d7; }
+.instrument button:active, .instrument button[aria-pressed="true"] { box-shadow: var(--recessed); background: #eee; }
+.instrument button[aria-pressed="true"] { font-weight: bold; }
+.instrument :focus-visible { outline: 2px dotted #000080; outline-offset: -4px; }
+.instrument .expand { margin-left: auto; padding: 0; font-size: 16px; width: 23px; min-height: 20px; line-height: 1; }
+.instrument select { box-shadow: var(--recessed); background-color: white; padding: 4px 6px; }
+.mode-tools, .media-list, .transport { display: flex; gap: 6px; padding: 7px 4px; align-items: center; }
+.mode-tools label { margin-right: auto; display: flex; align-items: center; gap: 7px; }
+.lab-panels { display: grid; grid-template-columns: minmax(0,1fr) 183px; margin: 0 4px; gap: 7px; }
+.instrument .scope {
+  background-color: #041328;
+  background-image: linear-gradient(#20486770 1px,transparent 1px),linear-gradient(90deg,#20486770 1px,transparent 1px);
+  background-size: 23px 23px;
+  position: relative;
+  color: #b5dfef;
+  font: 12px "Courier New", monospace;
+  min-height: 240px;
+  overflow: hidden;
+}
+.scope canvas { width: 100%; height: 100%; position: absolute; inset: 0; touch-action: none; cursor: grab; }
+.scope canvas:focus-visible { outline-color: white; }
+.scope canvas:active { cursor: grabbing; }
+.scope-id, .scope-tip, .color-key { position: absolute; pointer-events: none; }
+.scope-id { top: 11px; left: 12px; color: white; }
+.scope-tip { top: 11px; right: 12px; }
+.color-key { bottom: 10px; left: 12px; display: flex; gap: 6px; align-items: center; }
+.color-key i { display: inline-block; height: 8px; width: 92px; background: linear-gradient(90deg,#477dff,#26eac4,#ffdd4a,#ff6436); }
+.readings { display: flex; flex-direction: column; gap: 7px; }
+.instrument .meter { padding: 8px 10px 6px; text-align: right; background: #041d12; color: #80ff99; font: 12px "Courier New",monospace; }
+.meter output { display: block; font: bold 24px/1.3 "Courier New", monospace; letter-spacing: -.04em; }
+.material-list { display: grid; flex: 1; grid-template-rows: repeat(4,1fr); gap: 3px; }
+.material-list button { display: grid; grid-template-columns: 1fr auto; align-content: center; text-align: left; padding: 6px 9px; gap: 4px; }
+.material-list .value { font-family: "Courier New",monospace; }
+.material-list .track { grid-column: 1/-1; background: #848484; height: 5px; }
+.material-list .bar { display: block; background: #000080; height: 100%; }
+.transport input { flex: 1; min-width: 40px; accent-color: navy; cursor: pointer; }
+#arm-play { min-width: 68px; }
+.phase-value { min-width: 4ch; text-align: right; font-family: "Courier New",monospace; }
+.instrument .status { padding: 5px 8px; font-size: 12px; }
+.instrument:fullscreen { display: flex; flex-direction: column; }
+.instrument:fullscreen .lab-panels { flex: 1; min-height: 0; }
+.instrument:fullscreen .scope { min-height: 0; }
+.media-list button { flex: 1; }
+.screen { display: grid; grid-template: minmax(0,1fr) / minmax(0,1fr); place-items: center; background: #101010; aspect-ratio: 16/9; }
+.case-body figure .screen img, .screen video { display: block; width: 100%; height: 100%; min-height: 0; object-fit: contain; border: 0; }
+#flight-archive .status { margin-top: 5px; }
+@media (max-width: 650px) {
+  .lab-panels { grid-template-columns: 1fr; }
+  .instrument .scope { min-height: 195px; }
+  .mode-tools { flex-wrap: wrap; }
+  .mode-tools label { width: 100%; }
+  .mode-tools select { flex: 1; min-width: 0; }
+  .mode-tools button { flex: 1; }
+  .readings { gap: 5px; }
+  .instrument .meter { display: flex; justify-content: space-between; align-items: center; padding: 4px 10px; }
+  .material-list, .media-list { display: grid; grid-template: repeat(2,1fr) / repeat(2,minmax(0,1fr)); }
+  .material-list button { font-size: 12px; padding: 7px; }
+  .screen { aspect-ratio: 4/3; }
+  .scope-tip { top: 30px; right: auto; left: 12px; }
+  .instrument:fullscreen .lab-panels { grid-template-rows: 1fr auto; }
+}
+@media (max-width: 365px) {
+  .case-body .quad-results th, .case-body .quad-results td { padding: 3px; font-size: 14px; }
+  .material-list button { grid-template-columns: 1fr; text-align: center; }
+  .color-key i { width: 56px; }
+  .instrument .meter output { font-size: 20px; }
+}
+@media print {
+  #arm-lab .instrument, .media-list { display: none; }
+  #static-modes[hidden] { display: block; }
+}

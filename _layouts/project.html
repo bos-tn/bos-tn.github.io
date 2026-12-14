@@ -19,7 +19,7 @@ layout: default
 <video class="hero" autoplay muted loop playsinline preload="metadata" poster="{{ page.hero | relative_url }}" aria-label="{{ page.hero_alt }}">
 <source src="{{ page.hero_video | relative_url }}" type="video/mp4">
 </video>
-{% elsif page.hero %}<img class="hero" src="{{ page.hero | relative_url }}" alt="{{ page.hero_alt }}">{% endif %}
+{% elsif page.hero and page.inline_hero != true %}<img class="hero" src="{{ page.hero | relative_url }}" alt="{{ page.hero_alt }}">{% endif %}
 
 <hr>
 
