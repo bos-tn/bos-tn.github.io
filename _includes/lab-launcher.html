@@ -1,0 +1,31 @@
+<a class="lab-launch" href="{{ '/lab/' | relative_url }}" aria-haspopup="dialog">
+  <img src="{{ '/assets/lab/monitor.svg' | relative_url }}" width="32" height="30" alt="">
+  Walk around my lab
+</a>
+<dialog id="lab-window" aria-label="Boston Blake's 3D lab">
+  <iframe title="Walk around my lab"></iframe>
+</dialog>
+<script>
+(() => {
+  const link = document.querySelector('.lab-launch');
+  const win = document.getElementById('lab-window');
+  const frame = win.querySelector('iframe');
+  link.addEventListener('click', event => {
+    if (!win.showModal || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    frame.src = link.href;
+    win.showModal();
+    frame.focus();
+  });
+  window.addEventListener('message', event => {
+    if (event.origin !== location.origin || event.source !== frame.contentWindow) return;
+    if (event.data === 'lab-close') win.close();
+    if (event.data === 'lab-expand') win.classList.toggle('maximized');
+  });
+  win.addEventListener('close', () => {
+    frame.removeAttribute('src');
+    win.classList.remove('maximized');
+    link.focus();
+  });
+})();
+</script>

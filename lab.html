@@ -1,0 +1,107 @@
+---
+layout: null
+title: Walk around my lab
+permalink: /lab/
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title }} | {{ site.title }}</title>
+<link rel="stylesheet" href="{{ '/assets/lab/lab.css' | relative_url }}">
+</head>
+<body>
+<header>
+  <img src="{{ '/assets/lab/monitor.svg' | relative_url }}" width="21" height="20" alt="">
+  {{ site.title }}'s Lab
+  <button id="expand" hidden aria-label="Maximize window" title="Maximize window">□</button>
+  <a id="exit" href="{{ '/' | relative_url }}" target="_top" aria-label="Leave lab" title="Leave lab (Esc)">×</a>
+</header>
+<nav>
+  <button id="map" aria-keyshortcuts="m"><u>M</u>ap &amp; projects</button>
+  <span class="instructions"><b>WASD</b> walk &nbsp; <b>Drag / arrows</b> look &nbsp; <b>E / click</b> inspect</span>
+  <span class="touch-tip">Drag to look · Tap to inspect</span>
+  <button id="sound" aria-pressed="false">Sound off</button>
+</nav>
+<main>
+  <canvas id="world" tabindex="0" aria-label="3D lab. Walk with WASD, look with the arrow keys or drag, and press E at a bench. M opens the project map."></canvas>
+  <div id="loading">Starting lab…</div>
+  <span id="sight" hidden></span>
+  <button id="radar" aria-label="Open floor plan" title="Map and projects" hidden><canvas width="136" height="154"></canvas></button>
+  <div id="pad" hidden>
+    <button data-key="KeyW" aria-label="Walk forward">▲</button>
+    <button data-key="KeyA" aria-label="Step left">◀</button>
+    <button data-key="KeyD" aria-label="Step right">▶</button>
+    <button data-key="KeyS" aria-label="Walk back">▼</button>
+  </div>
+  <button id="inspect" hidden></button>
+</main>
+<footer>
+  <span id="status" role="status">Loading workshop</span>
+  <span><b id="visits">0</b> / <span id="total-projects">{{ site.data.lab.size }}</span> projects</span>
+  <span><b id="finds">0</b> / <span id="total-disks">3</span> disks</span>
+</footer>
+<dialog id="directory" aria-label="Lab map and projects">
+  <header>Lab map <button aria-label="Close map">×</button></header>
+  <div class="scroll">
+    <div class="layout">
+      <canvas id="plan" width="280" height="320" aria-label="Floor plan with numbered benches" title="Select a bench to visit"></canvas>
+      <section>
+        <p id="hint">Select a title to read its file. Choose <b>Go</b> or a bench on the map to visit it.</p>
+        {% for entry in site.data.lab %}
+        {% assign project = site.projects | where: "slug", entry.slug | first %}
+        {% if project %}
+        <div class="row" data-id="{{ project.slug }}" data-label="{{ entry.label }}">
+          <button class="read"><b>0{{ forloop.index }}</b> {{ entry.label }}</button>
+          <button class="go" aria-label="Visit {{ entry.label }}">Go</button>
+          <template>
+            <h1>{{ project.title | escape }}</h1>
+            <small>{{ project.timeframe | escape }}</small>
+            <div class="media">
+              {% if project.hero_video %}
+              <video controls playsinline preload="metadata" poster="{{ project.hero | relative_url }}" src="{{ project.hero_video | relative_url }}" aria-label="{{ project.hero_alt | escape }}"></video>
+              {% else %}
+              <img src="{{ project.hero | relative_url }}" alt="{{ project.hero_alt | escape }}">
+              {% endif %}
+              <figure hidden>
+                <img src="{{ entry.figure | prepend: '/' | prepend: project.slug | prepend: '/assets/projects/' | relative_url }}" alt="{{ entry.caption | escape }}">
+                <figcaption>{{ entry.caption }}</figcaption>
+              </figure>
+            </div>
+            <button class="toggle">Show second figure</button>
+            <p>{{ project.hook | escape }}</p>
+            <p><b>Bench notes</b><br>{{ entry.note }}</p>
+            <p><b>Role</b> &nbsp;{{ project.role | escape }}<br><b>Tools</b> &nbsp;{{ project.tools | join: ', ' | escape }}</p>
+            <a href="{{ project.url | relative_url }}" target="_blank" rel="noopener">Open full project page ↗</a>
+          </template>
+        </div>
+        {% endif %}
+        {% endfor %}
+        <div class="row" data-id="archive" data-label="Build archive">
+          <button class="read"><b>A</b> Build archive</button><button class="go" aria-label="Visit archive">Go</button>
+          <template>
+            <h1>From the shelves</h1>
+            <p><b>Infill and nozzle diameter · IMECE 2024</b><br>Printing PLA, ABS and TPU with smaller nozzles improved the finish but took longer. The trials also tracked adhesion, stringing and warping. <a href="https://doi.org/10.1115/IMECE2024-145944" target="_blank" rel="noopener">Paper ↗</a></p>
+            <p><b>PETG/PTFE · IMECE 2025</b><br>How does a blend of 90% PETG and 10% PTFE wear? The team varied wall count and top surface line width to study friction and strength. <a href="https://doi.org/10.1115/IMECE2025-165930" target="_blank" rel="noopener">Paper ↗</a></p>
+            <p><b>Onexia · 2024</b><br>A load cell helped measure the force, stroke and cycle rate for an automated production line. The final design used pneumatic actuation.</p>
+            <p><b>Tournament robot · 2023</b><br>A first-place finish in a local competition, under five pounds.</p>
+            <p><b>Personal builds</b><br>Gaming PCs assembled from scratch and home media servers built from recycled machines.</p>
+            <a href="{{ '/resume/' | relative_url }}" target="_blank" rel="noopener">See the full résumé ↗</a>
+          </template>
+        </div>
+      </section>
+    </div>
+    <p id="secrets">Look for three floppy disks with yellow labels. Each holds an idea for a future experiment.</p>
+    <button id="reset">Return to entrance</button>
+  </div>
+</dialog>
+<dialog id="file" aria-label="Project file">
+  <header><span></span><button aria-label="Close file">×</button></header>
+  <div class="scroll"></div>
+  <div class="actions"><button id="back">Back to lab</button></div>
+</dialog>
+<noscript>Enable JavaScript for the 3D tour or browse <a href="{{ '/projects/' | relative_url }}">engineering projects</a> and <a href="{{ '/systems/' | relative_url }}">systems</a>.</noscript>
+<script type="module" src="{{ '/assets/lab/tour.js' | relative_url }}"></script>
+</body>
+</html>

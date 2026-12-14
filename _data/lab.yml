@@ -1,0 +1,41 @@
+# Order sets the bench numbers. Slugs match the published case studies.
+- slug: isolator-test-table
+  label: Vibration table
+  note: The paired motors turn in opposite directions so the horizontal forces cancel. Air springs support the moving plate. The final rig cost $3,021.31, about 60% of the budget.
+  figure: build-assembled.jpg
+  caption: The aluminum supports, air springs and motors before wiring.
+- slug: electroplating-printer
+  label: Copper plating
+  note: The copper tube does two jobs. It feeds solution to the printed part and dissolves to replace the copper ions that plate onto it. A compliant mount flips the tube up and out of the way for printing.
+  figure: fig-setup.jpg
+  caption: The modified A1 with its power supply and solution feed.
+- slug: peek-printer-cfd
+  label: CreatBot PEEK-300
+  note: The model showed a hot zone away from the center of the bed. Moving the parts into it cut warping without modifying the printer. The thermocouples checked the inlets and outlets, leaving the bed map as a prediction.
+  figure: fig-bed-temperature.png
+  caption: Predicted bed temperatures with three tensile bars in place.
+- slug: beam-stack-isolator
+  label: Beam model
+  note: In the simulation, each beam takes a turn moving the most. The four peaks land at 42.9, 47.8, 51.0 and 56.3 Hz. The model has passed 16 tests. Physical validation is still ahead.
+  figure: fig-mode-shapes.png
+  caption: Displacement of the four beams at each peak.
+- slug: pla-cf-composites
+  label: Materials test
+  note: With a 0.4 mm nozzle, pure PLA reached 71.8 MPa in bending. Pure carbon fiber PLA reached just 62.0 MPa. The black outer layers around the red core are easy to spot at the fracture.
+  figure: fig-paper-cross-sections.jpg
+  caption: Cross sections of the layered specimens.
+- slug: quadcopter-arm-vibration
+  label: Flight test
+  note: The original measurements were lost. In the reconstructed model, the carbon fiber arm’s first bending frequency is 95.6 Hz, almost four times PLA’s 25.9 Hz. The full page lets you rotate all six modes and watch the flight footage.
+  figure: arms.png
+  caption: Arm designs from the quadcopter project.
+- slug: fog-server
+  label: FOG server
+  note: One machine, L3, took 274 minutes to image by itself after dropping its network link under load. That was twice as long as the entire 24-PC session. Later groups ran in batches of five to seven.
+  figure: fig-imaging-timeline.svg
+  caption: The arena deployment timeline.
+- slug: esports-ai-agent
+  label: Scheduler bot
+  note: Captains use !add to get a game onto the calendar. The !admin command starts a different process. A model can draft a fix, but a person has to review it. Unapproved drafts expire in seven days.
+  figure: fig-admin-flow.svg
+  caption: From a captain’s request to a reviewed change.

@@ -8,6 +8,7 @@ title: Home
 <b>{{ site.tagline }}</b><br>
 <b>{{ site.location }}</b><br>
 <b>Official Portfolio Home Page</b></p>
+{% include lab-launcher.html %}
 </div>
 
 {% include wip-notice.html %}

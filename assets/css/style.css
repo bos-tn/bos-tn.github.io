@@ -2,7 +2,7 @@
   Old-internet style, modeled on berkshirehathaway.com.
   Browser-default look on purpose: Times, black on white, blue underlined
   links, horizontal rules, and bordered HTML tables. No web fonts, no
-  rounded corners, no shadows, no JavaScript.
+  rounded corners. The lab launcher matches the project instruments.
 */
 
 body {
@@ -34,6 +34,40 @@ small, .small { font-size: 0.85em; }
 .home-head { text-align: center; }
 .home-head p { margin: 18px 0 10px; line-height: 1.5; }
 .home-head .big { font-size: 1.55em; letter-spacing: 0.02em; }
+
+.home-head .lab-launch {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: #c9c9c9;
+  color: black;
+  font: bold 14px Tahoma, Arial, sans-serif;
+  text-decoration: none;
+  padding: 7px 18px;
+  margin: 3px auto 16px;
+  box-shadow: inset 1px 1px white, inset -1px -1px #181818, inset 2px 2px #dedede, inset -2px -2px #808080;
+  outline: 1px solid black;
+}
+.home-head .lab-launch:hover { background: #dedede; }
+.home-head .lab-launch:focus-visible { outline: 2px dotted navy; outline-offset: 3px; }
+.home-head .lab-launch:active { box-shadow: inset 2px 2px #555, inset -2px -2px white; }
+#lab-window {
+  border: none;
+  padding: 0;
+  width: min(1160px, 95vw);
+  height: min(810px, 92vh);
+  height: min(810px, 92dvh);
+  max-width: none;
+  max-height: none;
+  background: silver;
+}
+#lab-window iframe { display: block; width: 100%; height: 100%; border: none; }
+#lab-window::backdrop { background: #010820ad; }
+html:has(#lab-window[open]) { overflow: hidden; }
+#lab-window.maximized { width: 100%; height: 100%; }
+@media (max-width: 740px), (max-height: 520px) {
+  #lab-window { width: 100%; height: 100%; }
+}
 
 /* Header on inner pages */
 .masthead { text-align: center; margin: 12px 0 4px; }
