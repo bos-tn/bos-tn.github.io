@@ -89,6 +89,13 @@ Chester, PA &middot; <a href="mailto:{{ site.email }}">{{ site.email }}</a> &mid
 <li>Connected AFM and print-path observations to macroscale results to recommend mid-range layer ratios.</li>
 </ul>
 
+<table class="entry"><tr><td><b>Optimization of 3D Printing Parameters for High-Performance PEEK Polymers: A Multiscale Analysis</b></td><td class="date">Aug 2024 to Feb 2025</td></tr></table>
+<p class="meta">Researcher.</p>
+<ul>
+<li>Optimized FDM print parameters for high-performance PEEK.</li>
+<li>Characterized parts with AFM and mechanical testing to improve surface quality and mechanical properties for engineering and biomedical uses.</li>
+</ul>
+
 <table class="entry"><tr><td><b>Infill Percentage vs. Nozzle Diameter in FDM 3D Printing</b></td><td class="date">2024</td></tr></table>
 <p class="meta">Second author. ASME IMECE 2024. <a href="https://doi.org/10.1115/IMECE2024-145944">doi.org/10.1115/IMECE2024-145944</a></p>
 <ul>
