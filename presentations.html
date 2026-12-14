@@ -1,0 +1,114 @@
+---
+layout: default
+title: Presentations and Posters
+hook: Presentations and research posters by Boston Blake at Widener University, 2023–2026.
+permalink: /presentations/
+tracks:
+  senior: Senior project
+  research: Research
+  course: Coursework
+stories:
+  - project: isolator-test-table
+    text: I led a team of six in designing and building a table to fatigue-test aircraft vibration isolators. These presentations follow the design from our first sketches through testing.
+    links:
+      shaker-concepts: First concepts
+      cdr: Critical design review
+      spteam9-final: Final presentation
+  - project: electroplating-printer
+    text: I first proposed plating copper between layers of plastic in my freshman engineering class. Two years later, I presented the working printer at SURCA.
+    links:
+      engr111-final: Original proposal
+      electroplating-printer: Printer design
+      surca-2025: SURCA 2025 poster
+  - project: pla-cf-composites
+    text: I tested how the arrangement of plain and carbon fiber PLA layers affected the tensile and flexural strength of printed parts.
+    links:
+      surca-2024: SURCA 2024 poster
+      pla-figures: Test figures
+      pla-composite-techconnect: TechConnect 2025 poster
+---
+{% assign decks = site.data.presentations %}
+<link rel="stylesheet" href="{{ '/assets/presentations/archive.css' | relative_url }}">
+<script defer src="{{ '/assets/presentations/archive.js' | relative_url }}"></script>
+
+<main id="presentations">
+<p class="section-title"><b>PRESENTATIONS &amp; POSTERS</b></p>
+<p class="center">{{ decks.size }} presentations and posters from Widener University, 2023&ndash;2026.<br>
+[ <a href="#featured">Featured projects</a> | <a href="#archive">Complete index</a> | <a href="#timeline">Presentation timeline</a> ]</p>
+
+<hr>
+<p class="section-title" id="featured"><b>FEATURED PROJECTS</b></p>
+<table class="projects" border="1" cellpadding="6" cellspacing="0" aria-labelledby="featured">
+{% for story in page.stories %}
+{% assign p = site.projects | where: "slug", story.project | first %}
+<tr>
+<td class="thumb"><a href="{{ p.url | relative_url }}"><img src="{{ p.hero | relative_url }}" alt="{{ p.hero_alt | escape }}" width="160"></a></td>
+<td class="desc"><a href="{{ p.url | relative_url }}"><b>{{ p.title }}</b></a><br>
+{{ story.text }}<br>
+<small>{% for link in story.links %}<a href="#{{ link[0] }}">{{ link[1] }}</a>{% unless forloop.last %} &middot; {% endunless %}{% endfor %}</small></td>
+</tr>
+{% endfor %}
+</table>
+
+<hr>
+<section id="archive" aria-labelledby="archive-title">
+<p class="section-title" id="archive-title"><b>COMPLETE INDEX (<span id="count" role="status">{{ decks.size }}</span>)</b></p>
+<p class="center">Select a title to view the slides. Use Next to advance and Replay to repeat an animation.<br>
+<small>For a complete PowerPoint file, <a href="mailto:{{ site.email }}?subject=Presentation%20request">email me</a>.</small></p>
+<p class="center" id="tools">
+<label>Search <input id="search" type="search" size="24" placeholder="Title, topic or year"></label>
+<label>Category <select id="track">
+<option value="all">All categories</option>
+{% for track in page.tracks %}{% assign group = decks | where: 'track', track[0] %}
+<option value="{{ track[0] }}">{{ track[1] }} ({{ group.size }})</option>
+{% endfor %}
+</select></label>
+</p>
+<details class="scope" id="timeline" hidden>
+<summary>Presentation timeline</summary>
+<p class="small center">Select a peak to open the slides. Taller peaks indicate longer presentations.</p>
+<div class="scroll">
+  <div id="plot" role="group" aria-label="Presentations in chronological order">
+    <svg aria-hidden="true"></svg>
+    <div id="peaks"></div>
+  </div>
+</div>
+<div id="tip" hidden></div>
+</details>
+<table id="entries" class="projects" border="1" cellpadding="6" cellspacing="0" data-root="{{ '/assets/presentations/slides/' | relative_url }}" aria-labelledby="archive-title">
+<thead><tr><th>Date</th><th>Presentation</th><th>Slides</th></tr></thead>
+<tbody>
+{% for d in decks %}
+<tr class="entry" data-track="{{ d.track }}" data-slides="{{ d.slides }}" data-shown="{{ d.shown }}" data-poster="{{ d.poster }}"
+    data-motion="{{ d.motion | join: ',' }}" data-transitions="{{ d.transitions | join: ',' }}"{% if d.path %} data-root="{{ d.path | relative_url }}"{% endif %}>
+  <td><time datetime="{{ d.date }}">{{ d.date | date: "%b %Y" }}</time></td>
+  <td><a href="#{{ d.slug }}"><strong>{{ d.title | escape }}</strong></a>
+  <small>(<span class="category">{{ page.tracks[d.track] }}</span>{% if d.poster %}, poster{% elsif d.motion %}, animated{% endif %})</small><br>
+  {{ d.blurb | escape }}</td>
+  <td class="center">{% if d.shown < d.slides %}{{ d.shown }} of {{ d.slides }}<br><small>Preview</small>{% else %}{{ d.slides }}{% endif %}</td>
+</tr>
+{% endfor %}
+</tbody>
+</table>
+<p id="empty" class="center" hidden>No matching presentations. <button>Clear filters</button></p>
+<noscript>Enable JavaScript to use the timeline and slide viewer.</noscript>
+</section>
+<p class="center small">[ <a href="#top">Back to top</a> | <a href="{{ '/projects/' | relative_url }}">Engineering Projects</a> ]</p>
+</main>
+
+<dialog id="viewer" aria-labelledby="deck-title">
+  <div class="heading">
+    <h2 id="deck-title"></h2>
+    <button id="close" aria-label="Close presentation" autofocus>×</button>
+  </div>
+  <div id="detail"></div>
+  <div id="stage"><img id="slide" alt=""><video muted playsinline aria-hidden="true" hidden></video></div>
+  <div class="controls">
+    <button id="prev" aria-label="Previous slide">Previous</button>
+    <span id="position" role="status"></span>
+    <button id="next" aria-label="Next slide">Next</button>
+    <button id="play" hidden>Replay</button>
+    <button id="zoom" aria-pressed="false">Zoom in</button>
+  </div>
+  <div id="film" role="group" aria-label="Slide thumbnails"></div>
+</dialog>

@@ -1,0 +1,79 @@
+/* Slide viewer for the weather station deck. Same window chrome as the other project instruments.
+   Without JavaScript the slides stack as plain figures. */
+.deck { margin: 22px 0; }
+.deck, .deck * { box-sizing: border-box; }
+.deck .deck-window {
+  --raised: inset 1px 1px #fff, inset -1px -1px #161616, inset 2px 2px #dedede, inset -2px -2px #808080;
+  --recessed: inset 1px 1px #808080, inset -1px -1px white, inset 2px 2px #181818, inset -2px -2px #dedede;
+  padding: 4px;
+  background: #c9c9c9;
+  box-shadow: var(--raised);
+  font: 13px/1.35 Tahoma, Arial, sans-serif;
+  text-align: left;
+  color: #000;
+}
+.deck .win-title {
+  display: flex; align-items: center; gap: 7px; min-height: 26px; padding: 3px 5px;
+  background: linear-gradient(90deg, #000080, #1558a3 70%, #6c9eca);
+  color: #fff; font-weight: bold;
+}
+.deck .win-title .ppt-icon {
+  width: 16px; height: 16px; flex: none; background: #c43e1c; border: 1px solid #fff;
+  color: #fff; font: bold 10px/14px Arial, sans-serif; text-align: center;
+}
+.deck .win-title .name { flex: 1; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+
+/* No-JS fallback: every slide shown in order */
+.deck .deck-stage { margin-top: 4px; }
+.deck .deck-slide { margin: 0 0 8px; }
+.deck .deck-slide img, .deck .deck-slide video { display: block; width: 100%; height: auto; border: 0; max-height: none; margin: 0; }
+.deck .deck-slide .label { display: block; padding: 2px 0 0; font-size: 12px; }
+.deck .deck-bar { display: none; }
+
+/* Viewer mode */
+.deck.on .deck-stage {
+  position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: #000;
+  box-shadow: var(--recessed); padding: 2px; cursor: pointer; outline: none; touch-action: pan-y;
+}
+.deck.on .deck-stage:focus-visible { outline: 2px dotted navy; outline-offset: 2px; }
+.deck.on .deck-slide {
+  position: absolute; inset: 2px; margin: 0; opacity: 0; visibility: hidden; z-index: 0;
+}
+.deck.on .deck-slide img, .deck.on .deck-slide video { width: 100%; height: 100%; object-fit: contain; background: #000; }
+.deck.on .deck-slide .label { display: none; }
+.deck.on .deck-slide.is-current { opacity: 1; visibility: visible; z-index: 2; }
+.deck.on .deck-slide.is-leaving { opacity: 1; visibility: visible; z-index: 1; }
+/* Transitions run from deck.js with the Web Animations API, using each slide's data-transition. */
+
+.deck.on .deck-bar {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 4px; padding: 2px 0;
+}
+.deck .deck-bar button, .deck .deck-bar select {
+  font: 13px Tahoma, Arial, sans-serif; color: #000; background: #c9c9c9;
+  border: 0; box-shadow: var(--raised); padding: 4px 10px; min-height: 26px; cursor: pointer;
+}
+.deck .deck-bar button:active { box-shadow: inset 1px 1px #555, inset -1px -1px #fff; }
+.deck .deck-bar button:focus-visible, .deck .deck-bar select:focus-visible { outline: 1px dotted #000; outline-offset: -5px; }
+.deck .deck-bar button[disabled] { color: #808080; text-shadow: 1px 1px #fff; cursor: default; }
+.deck .deck-bar .count {
+  flex: 1; min-width: 150px; padding: 4px 8px; background: #fff; box-shadow: var(--recessed);
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.deck .deck-bar select { max-width: 100%; }
+
+/* Full screen */
+.deck.on:fullscreen { background: #000; display: flex; align-items: center; justify-content: center; }
+.deck.on:fullscreen .deck-window { width: min(100vw, calc((100vh - 70px) * 16 / 9)); }
+
+@media (max-width: 560px) {
+  .deck .deck-bar .count { order: -1; flex-basis: 100%; }
+  .deck .deck-bar select { display: none; }
+}
+
+/* PowerPoint transition clips play over the stage */
+.deck .deck-tx { display: none; }
+.deck.on .deck-tx {
+  display: block; position: absolute; inset: 2px; width: calc(100% - 4px); height: calc(100% - 4px);
+  object-fit: contain; background: #000; z-index: 3; visibility: hidden; pointer-events: none;
+}
+.deck.on .deck-tx.is-playing { visibility: visible; }

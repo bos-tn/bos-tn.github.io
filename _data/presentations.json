@@ -1,0 +1,504 @@
+[
+  {
+    "slug": "project3",
+    "track": "course",
+    "title": "Privacy-protected health data analytics",
+    "blurb": "An ENGR 619 course proposal for how Virtua Health and Truveta could use health data in South Jersey while protecting patient privacy.",
+    "date": "2026-08-03",
+    "slides": 14,
+    "shown": 12,
+    "poster": false
+  },
+  {
+    "slug": "uas",
+    "track": "senior",
+    "title": "UAS isolator fatigue test table",
+    "blurb": "How vibration in unmanned aircraft shaped the requirements for our isolator fatigue test table.",
+    "date": "2026-06-09",
+    "slides": 21,
+    "shown": 21,
+    "poster": false,
+    "motion": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ]
+  },
+  {
+    "slug": "spteam9-final",
+    "track": "senior",
+    "title": "Final presentation, Team 9",
+    "blurb": "How Team 9 designed, built and tested a benchtop machine for fatigue testing aircraft vibration isolators.",
+    "date": "2026-04-17",
+    "slides": 21,
+    "shown": 21,
+    "poster": false,
+    "motion": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ]
+  },
+  {
+    "slug": "vibtable-poster",
+    "track": "senior",
+    "title": "Senior project expo poster",
+    "blurb": "The final poster for the isolator fatigue test table.",
+    "date": "2026-04-15",
+    "slides": 2,
+    "shown": 2,
+    "poster": true
+  },
+  {
+    "slug": "boeing-day-poster",
+    "track": "senior",
+    "title": "Boeing Day poster",
+    "blurb": "Our design targets included an 18 × 18 inch table, a 5–30 Hz frequency range and a $5,000 budget.",
+    "date": "2026-04-10",
+    "slides": 2,
+    "shown": 2,
+    "poster": true
+  },
+  {
+    "slug": "cdr",
+    "track": "senior",
+    "title": "Critical design review",
+    "blurb": "Plate and frame drawings, eccentric mass design, air spring data, MATLAB simulations and Arduino motor control.",
+    "date": "2026-04-06",
+    "slides": 49,
+    "shown": 49,
+    "poster": false,
+    "motion": [
+      7,
+      9,
+      21,
+      30,
+      33,
+      40
+    ]
+  },
+  {
+    "slug": "labeled-table",
+    "track": "senior",
+    "title": "Fully labeled vibration table",
+    "blurb": "An annotated view of the assembled table and a list of the electronics, pneumatics and hardware outside the CAD model.",
+    "date": "2026-03-23",
+    "slides": 3,
+    "shown": 3,
+    "poster": false
+  },
+  {
+    "slug": "nano-group4",
+    "track": "course",
+    "title": "4D-STEM in the SEM",
+    "blurb": "A paper review on data-efficient 4D-STEM in the SEM, taking it from 2D materials to metals.",
+    "date": "2026-03-03",
+    "slides": 16,
+    "shown": 12,
+    "poster": false,
+    "motion": [
+      2,
+      3,
+      4,
+      5,
+      8
+    ]
+  },
+  {
+    "slug": "pdr",
+    "track": "senior",
+    "title": "Preliminary design review",
+    "blurb": "How the rotating masses, air springs and motor drive work together, with a comparison of risks and design choices.",
+    "date": "2026-02-22",
+    "slides": 48,
+    "shown": 12,
+    "poster": false,
+    "motion": [
+      8
+    ]
+  },
+  {
+    "slug": "status-report",
+    "track": "senior",
+    "title": "Status report",
+    "blurb": "How our team managed milestones, risks, budget and procurement ahead of the critical design review.",
+    "date": "2026-02-16",
+    "slides": 11,
+    "shown": 11,
+    "poster": false
+  },
+  {
+    "slug": "summed-up",
+    "track": "senior",
+    "title": "Senior project summed up",
+    "blurb": "The whole project in one deck, from background and design goal through every major subsystem.",
+    "date": "2026-02-08",
+    "slides": 43,
+    "shown": 12,
+    "poster": false
+  },
+  {
+    "slug": "boeing-jan",
+    "track": "senior",
+    "title": "Sponsor update, January 2026",
+    "blurb": "Air spring testing, an Inventor dynamic sim of plate force and response, stress and deflection checks, and a modal analysis that finds one mode at 209.5 Hz.",
+    "date": "2026-01-19",
+    "slides": 46,
+    "shown": 12,
+    "poster": false,
+    "motion": [
+      8
+    ]
+  },
+  {
+    "slug": "soc-final",
+    "track": "course",
+    "title": "Gender and diversity in esports",
+    "blurb": "A sociology final on barriers to entry and representation in professional gaming.",
+    "date": "2025-12-05",
+    "slides": 9,
+    "shown": 9,
+    "poster": false
+  },
+  {
+    "slug": "dynamic-sim",
+    "track": "senior",
+    "title": "Dynamic simulation setup",
+    "blurb": "How the table’s dynamic simulation was set up, shown to our advisor for review.",
+    "date": "2025-12-02",
+    "slides": 12,
+    "shown": 12,
+    "poster": false,
+    "motion": [
+      5
+    ]
+  },
+  {
+    "slug": "background",
+    "track": "senior",
+    "title": "Background presentation",
+    "blurb": "Scope, design criteria, constraints, ASTM standards and UN sustainability goals, ending with a side-by-side of the final designs.",
+    "date": "2025-12-01",
+    "slides": 20,
+    "shown": 12,
+    "poster": false
+  },
+  {
+    "slug": "asme",
+    "track": "senior",
+    "title": "Benchtop vibration test stand, ASME",
+    "blurb": "How aircraft isolators respond to eVTOL vibration and which drive systems could reproduce it on a test stand.",
+    "date": "2025-11-17",
+    "slides": 8,
+    "shown": 8,
+    "poster": false
+  },
+  {
+    "slug": "widener-day",
+    "track": "research",
+    "title": "Mechanical engineering research at Widener Day",
+    "blurb": "AFM height and phase scans of PLA and ABS across humidity levels, microscale results at 330 and 360 °C, and a CFD study.",
+    "date": "2025-11-15",
+    "slides": 11,
+    "shown": 11,
+    "poster": false
+  },
+  {
+    "slug": "3d-print-prototypes",
+    "track": "research",
+    "title": "3D-printed prototypes",
+    "blurb": "Slicer setups, print times and filament use for a set of printed prototype parts.",
+    "date": "2025-11-10",
+    "slides": 18,
+    "shown": 12,
+    "poster": false
+  },
+  {
+    "slug": "adr",
+    "track": "senior",
+    "title": "Alternative design review",
+    "blurb": "A comparison of two drive options, an eccentric rotating mass and a pneumatic piston, by cost, risk and performance.",
+    "date": "2025-11-05",
+    "slides": 24,
+    "shown": 12,
+    "poster": false
+  },
+  {
+    "slug": "problem-statement",
+    "track": "senior",
+    "title": "Problem statement",
+    "blurb": "Why variable eVTOL rotor speeds create new vibration problems, what an isolator does, and the missing fatigue test stand this project builds.",
+    "date": "2025-10-06",
+    "slides": 5,
+    "shown": 5,
+    "poster": false,
+    "motion": [
+      2
+    ]
+  },
+  {
+    "slug": "shaker-concepts",
+    "track": "senior",
+    "title": "First concepts",
+    "blurb": "Each team member’s first shaker-table concepts, from crank-driven plates to vibrating housings.",
+    "date": "2025-09-23",
+    "slides": 12,
+    "shown": 12,
+    "poster": false
+  },
+  {
+    "slug": "surca-2025",
+    "track": "research",
+    "title": "FDM electroplating poster, SURCA 2025",
+    "blurb": "How a modified 3D printer deposits copper on plastic parts between layers.",
+    "date": "2025-09-17",
+    "slides": 1,
+    "shown": 1,
+    "poster": true
+  },
+  {
+    "slug": "electroplating-printer",
+    "track": "research",
+    "title": "In situ FDM electroplating",
+    "blurb": "A desktop printer that plates copper between layers. The slides cover the tool head, syringe pump, bistable mechanism and control software.",
+    "date": "2025-07-22",
+    "slides": 13,
+    "shown": 12,
+    "poster": false,
+    "motion": [
+      3,
+      11
+    ]
+  },
+  {
+    "slug": "pla-composite-techconnect",
+    "track": "research",
+    "title": "Tensile and flexural strength of printed PLA composites",
+    "blurb": "TechConnect World 2025 poster comparing PLA and carbon-fiber PLA in tensile and three-point bend testing.",
+    "date": "2025-05-20",
+    "slides": 1,
+    "shown": 1,
+    "poster": true
+  },
+  {
+    "slug": "pla-figures",
+    "track": "research",
+    "title": "PLA composite results figures",
+    "blurb": "Infill photos, tensile and three-point bend test setups, and 3D strength charts for the PLA composite study.",
+    "date": "2025-05-19",
+    "slides": 13,
+    "shown": 12,
+    "poster": false
+  },
+  {
+    "slug": "obstruction-losses",
+    "track": "course",
+    "title": "Obstruction losses in a pipe section",
+    "blurb": "Pressure loss across a butterfly valve in a 3D-printed pipe section, measured on a GUNT HM 150.11 rig at several flow rates.",
+    "date": "2025-04-30",
+    "slides": 22,
+    "shown": 22,
+    "poster": false,
+    "motion": [
+      4,
+      6,
+      13,
+      17
+    ]
+  },
+  {
+    "slug": "pa-manufacturing-expo",
+    "track": "research",
+    "title": "Additive manufacturing of PEEK components",
+    "blurb": "PA Manufacturing Expo poster from the Widener Additive Manufacturing Research Lab, with Makenzie Adamson and Ryan Mendenhall.",
+    "date": "2025-03-28",
+    "slides": 2,
+    "shown": 1,
+    "poster": true
+  },
+  {
+    "slug": "aam-visit",
+    "track": "research",
+    "title": "Lab research for American Additive Manufacturing",
+    "blurb": "An overview of our lab research on carbon fiber composites, sample preparation and PETG-PTFE friction testing for an industry visit.",
+    "date": "2025-03-01",
+    "slides": 57,
+    "shown": 57,
+    "poster": false,
+    "motion": [
+      35
+    ]
+  },
+  {
+    "slug": "flow-meter",
+    "track": "course",
+    "title": "Magnetic flow meter",
+    "blurb": "A short explainer on how a magnetic flow meter turns a flowing liquid into a measurable voltage.",
+    "date": "2025-02-25",
+    "slides": 2,
+    "shown": 2,
+    "poster": false
+  },
+  {
+    "slug": "thermal-expansion",
+    "track": "course",
+    "title": "Thermal expansion in metals",
+    "blurb": "Measuring the coefficient of thermal expansion of metals, following ASTM E228.",
+    "date": "2024-12-11",
+    "slides": 12,
+    "shown": 12,
+    "poster": false,
+    "motion": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ]
+  },
+  {
+    "slug": "thermoplastics",
+    "track": "course",
+    "title": "Rheology and non-Newtonian fluids",
+    "blurb": "How viscosity changes with shear rate as thermoplastic polymers flow through a printer.",
+    "date": "2024-12-03",
+    "slides": 10,
+    "shown": 10,
+    "poster": false,
+    "motion": [
+      2,
+      3,
+      4,
+      6,
+      8
+    ]
+  },
+  {
+    "slug": "surca-2024",
+    "track": "research",
+    "title": "PLA and PLA-CF composites, SURCA 2024",
+    "blurb": "My first research poster compares plain and carbon fiber PLA specimens made by fused deposition modeling.",
+    "date": "2024-09-10",
+    "slides": 1,
+    "shown": 1,
+    "poster": true
+  },
+  {
+    "slug": "weather-station",
+    "track": "course",
+    "title": "Weather station",
+    "blurb": "The opening sequence, assembly animations and airflow simulations, followed by my rain gauge drawings and the team parts list.",
+    "date": "2024-04-30",
+    "slides": 66,
+    "shown": 24,
+    "poster": false,
+    "path": "/assets/projects/weather-station/deck/",
+    "transitions": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "motion": [
+      9,
+      10,
+      11,
+      12,
+      13
+    ]
+  },
+  {
+    "slug": "engr115-group",
+    "track": "course",
+    "title": "Weather station CAD",
+    "blurb": "CAD models of the shaft, pin, cups and base, with assembly views and a bill of materials.",
+    "date": "2024-04-29",
+    "slides": 43,
+    "shown": 12,
+    "poster": false
+  },
+  {
+    "slug": "engr111-final",
+    "track": "course",
+    "title": "In-print electroplating",
+    "blurb": "My first-year proposal to deposit metal during a print became the basis for my electroplating research.",
+    "date": "2023-12-06",
+    "slides": 8,
+    "shown": 8,
+    "poster": false
+  },
+  {
+    "slug": "sports-asc",
+    "track": "course",
+    "title": "Sports culture",
+    "blurb": "A talk on how the United States idolizes athletic performance.",
+    "date": "2023-12-05",
+    "slides": 7,
+    "shown": 7,
+    "poster": false,
+    "motion": [
+      1,
+      6
+    ]
+  },
+  {
+    "slug": "moxie",
+    "track": "course",
+    "title": "MOXIE",
+    "blurb": "How NASA’s Mars oxygen experiment splits CO₂ by solid oxide electrolysis, and why that matters for ascent vehicles.",
+    "date": "2023-10-24",
+    "slides": 5,
+    "shown": 5,
+    "poster": false,
+    "motion": [
+      2,
+      4,
+      5
+    ]
+  }
+]

@@ -41,7 +41,7 @@ title: Home
 {% if site.github != "" %}
 <tr>
 <td><ul><li><a href="https://github.com/{{ site.github }}">GitHub</a><br><small>(external github.com)</small></li></ul></td>
-<td></td>
+<td><ul><li><a href="{{ '/presentations/' | relative_url }}">Presentations &amp; Posters</a><br><small>({{ site.data.presentations | size }} presentations and posters, 2023&ndash;2026)</small></li></ul></td>
 </tr>
 {% endif %}
 </table>
