@@ -69,7 +69,10 @@ html:has(#viewer[open]) { overflow: hidden; }
 #stage.zoomed > * { width: max(150%, 960px); height: auto; cursor: zoom-out; touch-action: auto; }
 #stage.zoomed.poster #slide { width: max(100%, 960px); }
 #viewer .controls { justify-content: center; flex-wrap: wrap; padding: 2px 0; }
-#play { min-width: 75px; }
+/* Reserve the playback slot across slides and size both controls for their longest labels. */
+#viewer.has-animation #play[hidden] { display: block !important; visibility: hidden; }
+#play { width: 6.25em; }
+#zoom { width: 6.75em; }
 #position { min-width: 4em; text-align: center; }
 #film { overflow-x: auto; padding: 4px; position: relative; box-shadow: var(--down); }
 #viewer #film button { flex: none; width: 96px; height: 58px; padding: 4px; }
@@ -82,7 +85,8 @@ html:has(#viewer[open]) { overflow: hidden; }
   #entries td { padding: 4px; }
   #viewer .controls { gap: 3px; font-size: 13px; }
   #viewer .controls button { padding: 9px 5px; }
-  #play { min-width: 58px; }
+  #play { width: 5.1em; }
+  #zoom { width: 5.6em; }
   #viewer #close { min-width: 34px; height: 34px; }
   #viewer #film button { width: 72px; height: 46px; }
 }

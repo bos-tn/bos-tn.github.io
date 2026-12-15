@@ -235,6 +235,7 @@
     root = entry.dataset.root || $('#entries').dataset.root + hash(entry).slice(1) + '/';
     motion = new Set(entry.dataset.motion.split(',').filter(Boolean).map(Number));
     transitions = new Set(entry.dataset.transitions.split(',').filter(Boolean).map(Number));
+    viewer.classList.toggle('has-animation', motion.size > 0 || transitions.size > 0);
     total = Number(entry.dataset.shown);
     stage.classList.toggle('poster', entry.dataset.poster === 'true');
     $('#deck-title').textContent = title(entry);
