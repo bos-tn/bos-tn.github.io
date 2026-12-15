@@ -1,15 +1,5 @@
 [
   {
-    "slug": "project3",
-    "track": "course",
-    "title": "Privacy-protected health data analytics",
-    "blurb": "An ENGR 619 course proposal for how Virtua Health and Truveta could use health data in South Jersey while protecting patient privacy.",
-    "date": "2026-08-03",
-    "slides": 14,
-    "shown": 12,
-    "poster": false
-  },
-  {
     "slug": "uas",
     "track": "senior",
     "title": "UAS isolator fatigue test table",
