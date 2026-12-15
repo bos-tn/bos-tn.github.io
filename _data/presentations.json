@@ -443,16 +443,6 @@
     ]
   },
   {
-    "slug": "engr115-group",
-    "track": "course",
-    "title": "Weather station CAD",
-    "blurb": "CAD models of the shaft, pin, cups and base, with assembly views and a bill of materials.",
-    "date": "2024-04-29",
-    "slides": 43,
-    "shown": 12,
-    "poster": false
-  },
-  {
     "slug": "engr111-final",
     "track": "course",
     "title": "In-print electroplating",
