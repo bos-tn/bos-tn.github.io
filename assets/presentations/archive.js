@@ -134,6 +134,11 @@
   const video = stage.querySelector('video');
   let sequence = 0;
 
+  function showStill() {
+    slide.src = imageURL(index);
+    slide.alt = title(current) + ', slide ' + index;
+  }
+
   function stopClip() {
     sequence++;
     video.onended = video.onplaying = video.onerror = null;
@@ -154,6 +159,8 @@
     play.textContent = 'Pause';
     video.onplaying = () => {
       video.hidden = false;
+      // Update the still only once the clip covers the outgoing slide.
+      showStill();
       play.textContent = 'Pause';
     };
     video.onended = () => {
@@ -168,12 +175,15 @@
       play.textContent = 'Replay';
     };
     video.onerror = () => {
+      showStill();
       video.hidden = true;
       play.textContent = 'Retry';
       $('#detail').textContent = 'Animation unavailable. Showing the still slide.';
     };
     video.play().catch(() => {
-      if (request === sequence && !video.error) play.textContent = 'Play';
+      if (request !== sequence || video.error) return;
+      showStill();
+      play.textContent = 'Play';
     });
   }
   function startAnimation() {
@@ -202,8 +212,6 @@
     stopClip();
     index = n;
     zoom(false);
-    slide.src = imageURL(n);
-    slide.alt = title(current) + ', slide ' + n;
     $('#position').textContent = n + ' / ' + total;
     $('#prev').disabled = n === 1;
     $('#next').disabled = n === total;
@@ -218,6 +226,7 @@
       else if (!previous || previous <= n) startAnimation();
       else if (motion.has(n) && transitions.size) playClip('s' + number(n));
     }
+    if (!previous || !video.hasAttribute('src')) showStill();
   }
   function show(entry) {
     hideTip();
